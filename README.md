@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
+| **Autor/a** | _Alfonso Salazar_ |
 | **Web publicada** | _https://tuusuario.github.io/instalacion-conectada-tunombre/_ |
 | **Mis tecnologías (Sprint 4)** | _..._ |
 
