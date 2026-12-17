@@ -11,14 +11,34 @@
 
   <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
   <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+    <div class="max-w-5xl mx-auto px-4 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="font-bold text-base md:text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
+        <nav class="hidden md:flex flex-wrap items-center gap-4 text-sm text-slate-300">
+          <a href="index.html" class="hover:text-white">Inicio</a>
+          <a href="nube.html" class="hover:text-white">La nube</a>
+          <a href="partes.html" class="hover:text-white">Partes</a>
+          <a href="instalacion.html" class="hover:text-white">Instalación conectada</a>
+          <a href="tecnologias.html" class="hover:text-white">Tecnologías</a>
+          <a href="propuesta.html" class="hover:text-white">Propuesta</a>
+        </nav>
+        <details class="md:hidden">
+          <summary class="cursor-pointer rounded border border-slate-600 px-3 py-2 text-sm">Menú</summary>
+          <nav class="absolute right-4 z-10 mt-2 w-56 rounded-lg bg-slate-800 p-3 text-sm shadow-lg">
+            <a href="index.html" class="block rounded px-3 py-2 hover:bg-slate-700">Inicio</a>
+            <a href="nube.html" class="block rounded px-3 py-2 hover:bg-slate-700">La nube</a>
+            <a href="partes.html" class="block rounded px-3 py-2 hover:bg-slate-700">Partes</a>
+            <a href="instalacion.html" class="block rounded px-3 py-2 hover:bg-slate-700">Instalación conectada</a>
+            <a href="tecnologias.html" class="block rounded px-3 py-2 hover:bg-slate-700">Tecnologías</a>
+            <a href="propuesta.html" class="block rounded px-3 py-2 hover:bg-slate-700">Propuesta</a>
+          </nav>
+        </details>
+      </div>
     </div>
   </header>
 
   <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 py-10 md:py-16">
     <p class="uppercase tracking-widest text-sm text-slate-500">Instalaciones eléctricas desde 2001</p>
     <h1 class="text-4xl font-bold mt-2">Bienvenido a la instalación conectada de ARGIA</h1>
     <p class="mt-4 text-lg text-slate-600 max-w-2xl">

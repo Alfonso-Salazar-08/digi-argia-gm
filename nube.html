@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La nube en ARGIA</title>
+  <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <header class="bg-slate-900 text-white">
+    <div class="max-w-5xl mx-auto px-4 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="font-bold text-base md:text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
+        <nav class="hidden md:flex flex-wrap items-center gap-4 text-sm text-slate-300">
+          <a href="index.html" class="hover:text-white">Inicio</a>
+          <a href="nube.html" class="hover:text-white">La nube</a>
+          <a href="partes.html" class="hover:text-white">Partes</a>
+          <a href="instalacion.html" class="hover:text-white">Instalación conectada</a>
+          <a href="tecnologias.html" class="hover:text-white">Tecnologías</a>
+          <a href="propuesta.html" class="hover:text-white">Propuesta</a>
+        </nav>
+        <details class="md:hidden">
+          <summary class="cursor-pointer rounded border border-slate-600 px-3 py-2 text-sm">Menú</summary>
+          <nav class="absolute right-4 z-10 mt-2 w-56 rounded-lg bg-slate-800 p-3 text-sm shadow-lg">
+            <a href="index.html" class="block rounded px-3 py-2 hover:bg-slate-700">Inicio</a>
+            <a href="nube.html" class="block rounded px-3 py-2 hover:bg-slate-700">La nube</a>
+            <a href="partes.html" class="block rounded px-3 py-2 hover:bg-slate-700">Partes</a>
+            <a href="instalacion.html" class="block rounded px-3 py-2 hover:bg-slate-700">Instalación conectada</a>
+            <a href="tecnologias.html" class="block rounded px-3 py-2 hover:bg-slate-700">Tecnologías</a>
+            <a href="propuesta.html" class="block rounded px-3 py-2 hover:bg-slate-700">Propuesta</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl mx-auto px-4 py-10">
+    <h1 class="text-3xl md:text-4xl font-bold text-slate-900">La nube en ARGIA</h1>
+
+    <section class="mt-6 rounded-lg bg-white p-5 shadow-sm">
+      <h2 class="text-2xl font-bold">¿Qué es la nube?</h2>
+      <p class="mt-3 text-lg leading-8">
+        La nube es una red global de servidores remotos conectados a internet que permite guardar,
+        administrar y procesar datos y aplicaciones sin depender del disco duro o la potencia de tu
+        propio dispositivo.
+      </p>
+      <p class="mt-3 text-lg leading-8">
+        IaaS, PaaS y SaaS son los tres modelos principales de servicios en la nube que cambian cuánto
+        gestiona el proveedor y cuánto gestionas tú: alquilas infraestructura (IaaS), un entorno para
+        desarrollar apps (PaaS) o un software listo para usar (SaaS).
+      </p>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="text-2xl font-bold">IaaS, PaaS y SaaS</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-3">
+        <article class="rounded-lg border border-slate-200 bg-white p-5">
+          <h3 class="text-xl font-bold text-slate-900">IaaS</h3>
+          <p class="mt-2">Alquiler de infraestructura: servidores, almacenamiento y red.</p>
+          <p class="mt-3 text-sm text-slate-600"><strong>Ejemplo ARGIA:</strong> alquilar servidores virtuales para guardar datos de varios clientes.</p>
+        </article>
+        <article class="rounded-lg border border-slate-200 bg-white p-5">
+          <h3 class="text-xl font-bold text-slate-900">PaaS</h3>
+          <p class="mt-2">Entorno preparado para desarrollar y publicar aplicaciones.</p>
+          <p class="mt-3 text-sm text-slate-600"><strong>Ejemplo ARGIA:</strong> Codespaces y GitHub Pages permiten preparar y publicar esta web.</p>
+        </article>
+        <article class="rounded-lg border border-slate-200 bg-white p-5">
+          <h3 class="text-xl font-bold text-slate-900">SaaS</h3>
+          <p class="mt-2">Software completo listo para usar desde el navegador.</p>
+          <p class="mt-3 text-sm text-slate-600"><strong>Ejemplo ARGIA:</strong> usar Google Sheets para consultar los partes de intervención.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="text-2xl font-bold">Servicios usados en este proyecto</h2>
+      <p class="mt-2 text-slate-600">
+        Los siguientes servicios han sido gratuitos para este proyecto. Sin su uso conjunto, esta página
+        y el funcionamiento completo del proyecto no estarían disponibles.
+      </p>
+
+      <div class="mt-4 overflow-x-auto rounded-lg border border-slate-200 bg-white">
+        <table class="min-w-full text-left text-sm">
+          <thead class="bg-slate-900 text-white">
+            <tr>
+              <th class="px-4 py-3">Servicio</th>
+              <th class="px-4 py-3">Para qué lo usamos</th>
+              <th class="px-4 py-3">Modelo</th>
+              <th class="px-4 py-3">Precio</th>
+              <th class="px-4 py-3">Qué pasaría si fallara</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <th class="px-4 py-3">GitHub</th>
+              <td class="px-4 py-3">Guardar el código y controlar las versiones de la web.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">No podríamos guardar cambios ni coordinar bien el proyecto.</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3">GitHub Pages</th>
+              <td class="px-4 py-3">Publicar la web de ARGIA en Internet.</td>
+              <td class="px-4 py-3">PaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">La web publicada dejaría de estar disponible en Internet.</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3">Codespaces</th>
+              <td class="px-4 py-3">Editar y probar los archivos desde un entorno preparado en la nube.</td>
+              <td class="px-4 py-3">PaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">No podríamos editar ni probar cómodamente desde este entorno.</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3">Copilot</th>
+              <td class="px-4 py-3">Ayudar a crear código y explicar problemas de la web.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">La creación necesitaría más trabajo manual, aunque la web seguiría publicada.</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3">Google Forms</th>
+              <td class="px-4 py-3">Recoger digitalmente los partes de intervención de los técnicos.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">Los técnicos no podrían enviar nuevos partes desde el formulario.</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3">Google Sheets</th>
+              <td class="px-4 py-3">Recibir, ordenar y consultar los datos de los partes en una hoja.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">No se mostrarían ni actualizarían los partes enviados.</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3">Plataforma del analizador de redes</th>
+              <td class="px-4 py-3">Recoger y almacenar las lecturas eléctricas de los cuadros.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Gratis en este proyecto</td>
+              <td class="px-4 py-3">Dejaríamos de recibir datos nuevos de los cuadros conectados.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-8 grid gap-6 md:grid-cols-2">
+      <article class="rounded-lg bg-emerald-50 p-5">
+        <h2 class="text-2xl font-bold text-emerald-900">Tres ventajas para ARGIA</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5">
+          <li><strong>Escalabilidad bajo demanda:</strong> podemos aumentar o reducir recursos según crezca el número de clientes.</li>
+          <li><strong>Ahorro inicial en hardware:</strong> no hace falta comprar servidores ni equipos muy potentes al principio.</li>
+          <li><strong>Acceso desde cualquier lugar:</strong> técnicos y oficina pueden consultar datos usando Internet.</li>
+        </ul>
+      </article>
+
+      <article class="rounded-lg bg-amber-50 p-5">
+        <h2 class="text-2xl font-bold text-amber-900">Tres inconvenientes para ARGIA</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5">
+          <li><strong>Dependencia de Internet:</strong> sin conexión no podremos consultar o enviar información.</li>
+          <li><strong>Privacidad y seguridad:</strong> los datos quedan fuera de la empresa y debemos protegerlos.</li>
+          <li><strong>Coste o dependencia del proveedor:</strong> el precio puede subir y cambiar de proveedor puede ser difícil.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
+    ARGIA Instalaciones Eléctricas S.L. · Empresa ficticia con fines educativos
+  </footer>
+</body>
+</html>
